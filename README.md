@@ -206,16 +206,6 @@ final_score = (text_score * 0.45) + (face_score * 0.30) + (voice_score * 0.25)
 
 ---
 
-## 🆘 Crisis Support Resources
-
-| Helpline | Number | Availability |
-|---|---|---|
-| iCall (TISS) | 9152987821 | Mon-Sat, 8AM-10PM |
-| Vandrevala Foundation | 1860-2662-345 | 24/7 |
-| NIMHANS | 080-46110007 | Mon-Sat |
-
----
-
 ## 👩‍💻 Developer
 
 **Nireekshana**
@@ -244,3 +234,8 @@ This project is licensed under the MIT License.
 <p align="center">
   Built with ❤️ for student mental wellness | 🔒 Privacy First | 🆓 Free Forever
 </p>
+
+<img width="922" height="854" alt="image" src="https://github.com/user-attachments/assets/285d14c9-326e-40f1-91b3-526fa9b59b2d" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2e57ca1b-ab1e-4066-98a5-dab2b1b0fcd1" />
+
+

@@ -206,15 +206,6 @@ final_score = (text_score * 0.45) + (face_score * 0.30) + (voice_score * 0.25)
 
 ---
 
-## 👩‍💻 Developer
-
-**Nireekshana**
-- 🎓 B.Tech CSE (AI/ML) — MLR Institute of Technology, Hyderabad (2026)
-- 💼 [LinkedIn](https://linkedin.com/in/your-profile)
-- 🐙 [GitHub](https://github.com/Nireekshanach)
-
----
-
 ## 📄 License
 
 This project is licensed under the MIT License.

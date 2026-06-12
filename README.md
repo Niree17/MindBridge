@@ -227,6 +227,7 @@ This project is licensed under the MIT License.
 </p>
 
 <img width="922" height="854" alt="image" src="https://github.com/user-attachments/assets/285d14c9-326e-40f1-91b3-526fa9b59b2d" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2e57ca1b-ab1e-4066-98a5-dab2b1b0fcd1" />
+<img width="1839" height="868" alt="Screenshot 2026-06-12 115738" src="https://github.com/user-attachments/assets/b910040c-8193-43aa-9cdb-c3f819105616" />
+
 
 
